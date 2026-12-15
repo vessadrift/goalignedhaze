@@ -36,6 +36,18 @@ void geometric_sum() {
     (void)acc;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int noble_grove();
 extern "C" void noble_hollow();
 extern "C" void brisk_cove();
@@ -46,8 +58,11 @@ int main() {
     least_multiple();
     count_bits();
     geometric_sum();
+    half_value();
+    min_of_two();
     noble_hollow();
     brisk_cove();
     hidden_haven();
+    return noble_grove();
     return noble_grove();
 }
