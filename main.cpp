@@ -1,0 +1,53 @@
+#include <string>
+#include <vector>
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+extern "C" int noble_grove();
+extern "C" void noble_hollow();
+extern "C" void brisk_cove();
+extern "C" void hidden_haven();
+
+int main() {
+    midpoint_value();
+    least_multiple();
+    count_bits();
+    geometric_sum();
+    noble_hollow();
+    brisk_cove();
+    hidden_haven();
+    return noble_grove();
+}
