@@ -30,6 +30,24 @@ void half_value() {
     (void)half;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int noble_grove();
 extern "C" void noble_hollow();
 extern "C" void brisk_cove();
@@ -40,9 +58,12 @@ int main() {
     count_bits();
     geometric_sum();
     half_value();
+    least_multiple();
+    min_of_two();
     noble_hollow();
     brisk_cove();
     hidden_haven();
+    return noble_grove();
     return noble_grove();
     return noble_grove();
     return noble_grove();
