@@ -48,6 +48,19 @@ void min_of_two() {
     (void)m;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
 extern "C" int noble_grove();
 extern "C" void noble_hollow();
 extern "C" void brisk_cove();
@@ -60,9 +73,12 @@ int main() {
     half_value();
     least_multiple();
     min_of_two();
+    sum_range();
+    xor_checksum();
     noble_hollow();
     brisk_cove();
     hidden_haven();
+    return noble_grove();
     return noble_grove();
     return noble_grove();
     return noble_grove();
