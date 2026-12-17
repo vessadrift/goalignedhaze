@@ -42,12 +42,6 @@ void least_multiple() {
     (void)lcm;
 }
 
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
 void sum_range() {
     int acc = 0;
     for (int i = 10; i <= 20; ++i) acc += i;
@@ -72,12 +66,12 @@ int main() {
     geometric_sum();
     half_value();
     least_multiple();
-    min_of_two();
     sum_range();
     xor_checksum();
     noble_hollow();
     brisk_cove();
     hidden_haven();
+    return noble_grove();
     return noble_grove();
     return noble_grove();
     return noble_grove();
