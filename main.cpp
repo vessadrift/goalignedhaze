@@ -55,21 +55,6 @@ void xor_checksum() {
     (void)checksum;
 }
 
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 extern "C" int noble_grove();
 extern "C" void noble_hollow();
 extern "C" void brisk_cove();
@@ -83,11 +68,10 @@ int main() {
     least_multiple();
     sum_range();
     xor_checksum();
-    min_of_two();
-    gcd_triple();
     noble_hollow();
     brisk_cove();
     hidden_haven();
+    return noble_grove();
     return noble_grove();
     return noble_grove();
     return noble_grove();
