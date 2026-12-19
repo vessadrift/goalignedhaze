@@ -7,16 +7,6 @@ void midpoint_value() {
     (void)mid;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void geometric_sum() {
     int acc = 0;
     int term = 1;
@@ -92,7 +82,6 @@ extern "C" void hidden_haven();
 
 int main() {
     midpoint_value();
-    count_bits();
     geometric_sum();
     half_value();
     xor_checksum();
