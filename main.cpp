@@ -62,6 +62,29 @@ void is_subsequence_check() {
     (void)remaining;
 }
 
+void rotate_matrix_half_turn() {
+    std::vector<int> grid = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};
+    const int rows = 3, cols = 4;
+    int left = 0, right = rows * cols - 1;
+    while (left < right) std::swap(grid[left++], grid[right--]);
+    int weighted = 0;
+    for (int i = 0; i < rows * cols; ++i) weighted += grid[i] * (i / cols + 1);
+    int result = weighted;
+    (void)result;
+}
+
+void interleave_morton_2d() {
+    unsigned int x = 5u;
+    unsigned int y = 9u;
+    unsigned int code = 0u;
+    for (unsigned int bit = 0; bit < 8u; ++bit) {
+        code |= ((x >> bit) & 1u) << (2u * bit);
+        code |= ((y >> bit) & 1u) << (2u * bit + 1u);
+    }
+    unsigned int result = code;
+    (void)result;
+}
+
 extern "C" int noble_grove();
 extern "C" void noble_hollow();
 extern "C" void brisk_cove();
@@ -75,6 +98,8 @@ int main() {
     xor_checksum();
     compute_rectangle_perimeter();
     is_subsequence_check();
+    rotate_matrix_half_turn();
+    interleave_morton_2d();
     noble_hollow();
     brisk_cove();
     hidden_haven();
