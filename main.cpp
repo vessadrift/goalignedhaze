@@ -30,24 +30,6 @@ void half_value() {
     (void)half;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 void xor_checksum() {
     int values[4] = {12, 7, 25, 40};
     int checksum = 0;
@@ -90,25 +72,11 @@ int main() {
     count_bits();
     geometric_sum();
     half_value();
-    least_multiple();
-    sum_range();
     xor_checksum();
     compute_rectangle_perimeter();
     is_subsequence_check();
     noble_hollow();
     brisk_cove();
     hidden_haven();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
-    return noble_grove();
     return noble_grove();
 }
